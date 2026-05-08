@@ -1,0 +1,236 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    border: 2px solid #8b1e3f;
+    padding: 10px;
+    background-color: #ffd6de;
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    border: 2px dashed #ff4f81;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #fff0f4;
+}
+
+.logo {
+    border: 2px solid #ff4f81;
+    padding: 20px 40px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #8b1e3f;
+}
+
+/* Navegação principal */
+.primary-nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    border: 2px solid #8b1e3f;
+    padding: 10px;
+    background-color: #ffe5eb;
+}
+
+.primary-nav div {
+    background: #8b1e3f;
+    color: white;
+    padding: 10px;
+    font-size: 12px;
+    border-radius: 5px;
+}
+
+/* Busca */
+.search {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.search label {
+    font-size: 14px;
+    color: #8b1e3f;
+    font-weight: bold;
+}
+
+.search input {
+    padding: 6px 10px;
+    border: 1px solid #8b1e3f;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.search button {
+    padding: 6px 14px;
+    background-color: #8b1e3f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.search button:hover {
+    background-color: #6a1530;
+}
+
+/* Layout principal */
+.container {
+    display: grid;
+    grid-template-columns: 150px 1fr 250px;
+    gap: 15px;
+}
+
+/* Navegação secundária */
+.secondary-nav {
+    border: 2px solid #ff9bb3;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+    background-color: #fff0f4;
+}
+
+.secondary-nav div {
+    border: 1px solid #8b1e3f;
+    padding: 20px 10px;
+    text-align: center;
+    font-size: 12px;
+    background-color: white;
+}
+
+/* Conteúdo principal */
+main {
+    border: 2px dashed #8b1e3f;
+    color: #5a0d24;
+    padding: 10px;
+    background-color: #fff;
+}
+
+article {
+    border: 2px solid #8b1e3f;
+    padding: 15px;
+    background-color: #fff5f7;
+    border-radius: 8px;
+}
+
+h1, h2 {
+    margin-top: 0;
+    color: #8b1e3f;
+}
+
+/* Galeria de imagens */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.galeria img {
+    width: 180px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 2px solid #ff9bb3;
+}
+
+/* Barra lateral */
+aside {
+    border: 2px solid #8b1e3f;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #fff0f4;
+}
+
+section {
+    border: 2px solid #ff4f81;
+    padding: 10px;
+    background: white;
+    border-radius: 5px;
+}
+
+section h3 {
+    color: #8b1e3f;
+    margin-top: 0;
+}
+
+section ul {
+    padding-left: 18px;
+    color: #5a0d24;
+}
+
+.musica-titulo {
+    margin: 5px 0 10px;
+    color: #5a0d24;
+}
+
+/* Vídeo responsivo */
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* proporção 16:9 */
+    height: 0;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Rodapé */
+footer {
+    border: 2px dashed #ff4f81;
+    margin-top: 15px;
+    padding: 20px;
+    text-align: center;
+    background-color: #fff0f4;
+    color: #8b1e3f;
+    font-style: italic;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .secondary-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .secondary-nav div {
+        padding: 10px;
+        flex: 1;
+    }
+
+    .logo {
+        padding: 12px 20px;
+        font-size: 18px;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
